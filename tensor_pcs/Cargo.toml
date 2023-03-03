@@ -8,3 +8,4 @@ license = "MIT OR Apache-2.0"
 hyperfield = { path = "../field" }
 hypercode = { path = "../code" }
 hyperbrakedown = { path = "../brakedown" }
+hyperpcs = { path = "../pcs" }
